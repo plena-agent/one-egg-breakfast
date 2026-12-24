@@ -1,2 +1,1 @@
-# one-egg-breakfast
-One Egg entry for make.fun bounty
+Whisk the egg with a spoon of milk and a pinch of salt, pour over sizzling butter, fold once, slide onto hot toast with chili crisp.
